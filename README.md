@@ -2,23 +2,35 @@
 
 障害福祉・介護の現場で8年間「使う人の自立を支える仕組みづくり」に携わったのち、ITの力でより多くの人の課題解決に貢献したいと考え、エンジニアへのキャリアチェンジを目指しています。
 
-現在、大阪府主催の公共職業訓練「Python＋Javaプログラマー養成科」（2026年8月〜12月）にて、Webアプリケーション開発とデータベース構築の基礎を体系的に学んでいます。
+現在、大阪府主催の公共職業訓練「Python＋Javaプログラマー養成科」（2026年8月〜12月）にて、Webアプリケーション開発から仮想環境・サーバー構築まで幅広く学んでいます。
 
 ---
 
-## 🛠 学習中の技術・スキル
+## 📚 職業訓練校での学習内容（2026年8月〜12月）
 
-- **バックエンド**：Java (Servlet / JSP / Jakarta EE), Python
-- **フロントエンド**：HTML5, CSS3, JavaScript
-- **データベース / インフラ**：SQL, MariaDB, Ubuntu, AlmaLinux
-- **開発ツール**：Eclipse, Apache Tomcat, Git / GitHub, XAMPP
+未経験からフルスタックに活躍できる土台を築くため、フロントエンド・バックエンド・インフラ構築を体系的に習得しました。
+
+- **Java Web開発**：Javaの基本文法、オブジェクト指向、Servlet / JSPを用いたWebアプリ開発およびSpringフレームワークへの移行・実装
+- **Pythonプログラミング**：基本構文の習得、Webスクレイピング（条件を指定したデータの抽出・取得処理）
+- **フロントエンド基礎**：HTML / CSSによる画面設計、JavaScriptを用いた画面の動きやタイマー制御などの基本処理
+- **データベース（SQL）**：MariaDBを用いたテーブル設計、データの登録・検索・更新・削除、テーブル結合、初期セキュリティ設定
+- **仮想環境・サーバー構築**：VirtualBox / Vagrantを用いた仮想マシン（Ubuntu / AlmaLinux）の構築、VS Code（Remote-SSH）での接続、Apache / Nginx・PHP・MariaDBによるWebサーバー環境構築およびWordPressの導入
+
+---
+
+## 🛠 使用技術・開発ツール
+
+- **言語**：Java (21), Python, JavaScript, HTML, CSS, PHP, SQL
+- **フレームワーク / 仕様**：Spring, Jakarta EE (Servlet / JSP), JSTL
+- **データベース**：MariaDB
+- **OS / サーバー / ツール**：Linux (Ubuntu, AlmaLinux), VirtualBox, Vagrant, Apache, Nginx, Apache Tomcat 10, Eclipse, VS Code, Git / GitHub, XAMPP
 
 ---
 
 ## 💻 主な制作物（ポートフォリオ）
 
 ### [手話単語フラッシュ学習アプリ（ShuwaApp）](https://github.com)
-前職の就労支援の現場で聴覚障害のある方と関わった経験と、自身の手話学習での課題から開発したWebアプリです。
+訓練校での学びの総復習として設計から実装まで自力で開発したWebアプリです。前職の就労支援の現場で聴覚障害のある方と関わった経験と、自身の手話学習での課題から開発しました。
 - **特徴**：揺れる電車内でも片手で使える2ボタン設計、単語表示から2秒後に手話動画を自動再生するフラッシュカードUI
 - **工夫点**：`db.properties` の切り出し（`.gitignore` 設定）によるセキュリティ対策、処理の1行ずつの解読・理解
 
