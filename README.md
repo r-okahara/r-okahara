@@ -1,16 +1,30 @@
-## Hi there 👋
+# こんにちは！岡原と申します 👋
 
-<!--
-**r-okahara/r-okahara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+障害福祉・介護の現場で8年間「使う人の自立を支える仕組みづくり」に携わったのち、ITの力でより多くの人の課題解決に貢献したいと考え、エンジニアへのキャリアチェンジを目指しています。
 
-Here are some ideas to get you started:
+現在、大阪府主催の公共職業訓練「Python＋Javaプログラマー養成科」（2026年8月〜12月）にて、Webアプリケーション開発とデータベース構築の基礎を体系的に学んでいます。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 学習中の技術・スキル
+
+- **バックエンド**：Java (Servlet / JSP / Jakarta EE), Python
+- **フロントエンド**：HTML5, CSS3, JavaScript
+- **データベース / インフラ**：SQL, MariaDB, Ubuntu, AlmaLinux
+- **開発ツール**：Eclipse, Apache Tomcat, Git / GitHub, XAMPP
+
+---
+
+## 💻 主な制作物（ポートフォリオ）
+
+### [手話単語フラッシュ学習アプリ（ShuwaApp）](https://github.com)
+前職の就労支援の現場で聴覚障害のある方と関わった経験と、自身の手話学習での課題から開発したWebアプリです。
+- **特徴**：揺れる電車内でも片手で使える2ボタン設計、単語表示から2秒後に手話動画を自動再生するフラッシュカードUI
+- **工夫点**：`db.properties` の切り出し（`.gitignore` 設定）によるセキュリティ対策、処理の1行ずつの解読・理解
+
+---
+
+## 🌱 大切にしていること・目指すエンジニア像
+
+福祉の現場で培った**「相手の潜在的なニーズを言語化し、隣に立って同じ目線で必要な仕組みを形にする力」**を強みとしています。
+コードを書くだけでなく、実際に使う人の視点や現場の課題に寄り添い、長く愛されるシステムを作れるエンジニアを目指しています。
